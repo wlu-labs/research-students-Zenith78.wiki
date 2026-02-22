@@ -11,3 +11,16 @@ Created plots to compare time spent plugged in and energy used based on charger 
 <img width="1389" height="490" alt="image" src="https://github.com/user-attachments/assets/fbbeb3fc-96fd-4fc7-b070-6167d55c2db8" />
 
 ### Currently working on comparing data for weekdays/weekends/holiday and using CCF to understand the relationship between EV Plugins/plug outs and volume of traffic
+
+## Feb 22, 2026
+
+Analyzing plugin/plugout times differentiated on weekdays/weekends
+
+Weekdays: 
+<img width="630" height="470" alt="image" src="https://github.com/user-attachments/assets/49ddb2b3-624e-4955-967c-89adfdf1a192" />
+
+Weekends:
+<img width="630" height="470" alt="image" src="https://github.com/user-attachments/assets/c9a26cc8-a22a-446b-b50a-93bac5473ebd" />
+
+### Working on getting the CCF between plugin/plugout times and nearby traffic
+
